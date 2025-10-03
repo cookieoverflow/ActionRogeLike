@@ -1,0 +1,26 @@
+[
+	{
+		"file": "C:\\Users\\ketpa\\Documents\\Unreal Projects\\ActionRogeLike\\Source\\ActionRogeLike\\ActionRogeLike.Build.cs",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\ketpa\\Documents\\Unreal Projects\\ActionRogeLike\\.vscode\\compileCommands_Default\\ActionRogeLike.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\ketpa\\Documents\\Unreal Projects\\ActionRogeLike\\Source\\ActionRogeLike\\ActionRogeLike.cpp",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\ketpa\\Documents\\Unreal Projects\\ActionRogeLike\\.vscode\\compileCommands_Default\\ActionRogeLike.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "C:\\Users\\ketpa\\Documents\\Unreal Projects\\ActionRogeLike\\Source\\ActionRogeLike\\ActionRogeLike.h",
+		"arguments": [
+			"C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+			"@C:\\Users\\ketpa\\Documents\\Unreal Projects\\ActionRogeLike\\.vscode\\compileCommands_Default\\ActionRogeLike.1.rsp"
+		],
+		"directory": "C:\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source"
+	}
+]
